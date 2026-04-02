@@ -437,10 +437,10 @@ section {
 
 .founder-content {
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 320px 1fr;
   gap: 60px;
-  align-items: center;
-  max-width: 1000px;
+  align-items: start;
+  max-width: 1050px;
   margin: 0 auto;
   margin-top: 60px;
 }
@@ -448,16 +448,19 @@ section {
 .founder-image-wrapper {
   display: flex;
   justify-content: center;
+  position: sticky;
+  top: 120px;
 }
 
 .founder-photo {
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
+  width: 100%;
+  max-width: 300px;
+  border-radius: 20px;
   object-fit: cover;
   object-position: top;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
-  border: 4px solid #e2e8f0;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15);
+  border: 3px solid #e2e8f0;
+  aspect-ratio: 3 / 4;
 }
 
 .founder-details {
@@ -756,8 +759,11 @@ section {
   }
 
   .founder-photo {
-    width: 180px;
-    height: 180px;
+    max-width: 240px;
+  }
+
+  .founder-image-wrapper {
+    position: static;
   }
 
   .ecosystem-grid {
@@ -839,8 +845,7 @@ section {
   }
 
   .founder-photo {
-    width: 160px;
-    height: 160px;
+    max-width: 220px;
   }
 
   .founder-name {
@@ -931,8 +936,7 @@ section {
   }
 
   .founder-photo {
-    width: 140px;
-    height: 140px;
+    max-width: 200px;
   }
 
   .cta-title {

@@ -53,7 +53,7 @@ const AboutUs = () => {
             <h2 className="section-title">Meet Our Founder</h2>
             <div className="founder-detail-content">
               <div className="founder-image-large">
-                <img src="/founder.png" alt="Founder" className="founder-photo-large" />
+                <img src="/founder_image.png" alt="Founder" className="founder-photo-large" />
               </div>
               <div className="founder-info">
                 <h3 className="founder-name-large">{founderData.founder.name}</h3>
