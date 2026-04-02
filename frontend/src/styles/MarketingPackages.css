@@ -833,6 +833,111 @@
     padding: 32px 24px;
   }
 
+  .premium-actions {
+    flex-direction: column;
+  }
+
+  .premium-features {
+    grid-template-columns: 1fr;
+  }
+
+  .support-grid,
+  .choose-us-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-sponsor-section {
+    padding: 40px 24px;
+  }
+
+  .premium-package-name {
+    font-size: 2rem;
+  }
+
+  .premium-price {
+    font-size: 2.5rem;
+  }
+
+  .package-name {
+    font-size: 1.5rem;
+  }
+
+  .current-price {
+    font-size: 2rem;
+  }
+
+  .premium-sponsorship-name {
+    font-size: 2.25rem;
+  }
+
+  .premium-sponsorship-card {
+    padding: 40px 24px;
+  }
+
+  .premium-sponsorship-card .premium-price {
+    font-size: 3rem;
+  }
+
+  .premium-sponsorship-card .premium-features {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .premium-sponsorship-card .premium-actions {
+    flex-direction: column;
+  }
+
+  .premium-sponsorship-card .premium-btn-primary,
+  .premium-sponsorship-card .premium-btn-secondary {
+    padding: 16px 32px;
+    font-size: 1rem;
+  }
+
+  .impact-statement-box {
+    padding: 28px 20px;
+  }
+
+  .power-line-note {
+    padding: 24px 16px;
+  }
+
+  .thank-you-box {
+    padding: 28px 20px;
+  }
+
+  .thank-you-box h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .marketing-packages-grid,
+  .sponsorship-packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marketing-package-card {
+    padding: 24px;
+  }
+
+  .package-name {
+    font-size: 1.25rem;
+  }
+
+  .current-price {
+    font-size: 1.75rem;
+  }
+
+  .premium-sponsorship-container {
+    margin-top: 60px;
+    padding: 40px 0;
+  }
+
+  .premium-sponsorship-card {
+    padding: 28px 16px;
+  }
+}
+
 
 /* Careers Opportunities Section */
 .careers-opportunities-section {
@@ -875,7 +980,7 @@
 
 .careers-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
   gap: 40px;
 }
 
@@ -1030,24 +1135,15 @@
 
   .careers-subsection-title {
     font-size: 1.5rem;
-  }
-}
-
-  .premium-actions {
-    flex-direction: column;
+    flex-wrap: wrap;
   }
 
-  .premium-features {
-    grid-template-columns: 1fr;
+  .career-position-title {
+    font-size: 1.375rem;
   }
 
-  .support-grid,
-  .choose-us-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .why-sponsor-section {
-    padding: 40px 24px;
+  .careers-opportunities-section {
+    padding: 60px 0;
   }
 }
 

@@ -437,7 +437,7 @@ section {
 
 .founder-content {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 280px 1fr;
   gap: 60px;
   align-items: center;
   max-width: 1000px;
@@ -450,21 +450,14 @@ section {
   justify-content: center;
 }
 
-.founder-image-placeholder {
-  width: 200px;
-  height: 200px;
+.founder-photo {
+  width: 220px;
+  height: 220px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #ff6b6b 0%, #667eea 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
-}
-
-.founder-initials {
-  font-size: 3rem;
-  font-weight: 800;
-  color: white;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 4px solid #e2e8f0;
 }
 
 .founder-details {
@@ -747,21 +740,66 @@ section {
 }
 
 /* Responsive Design */
+@media (max-width: 968px) {
+  .founder-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .founder-details {
+    text-align: center;
+  }
+
+  .founder-achievements {
+    align-items: center;
+  }
+
+  .founder-photo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .ecosystem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
 @media (max-width: 768px) {
+  .hero-section {
+    min-height: auto;
+    padding: 60px 20px;
+  }
+
   .hero-headline {
-    font-size: 2.25rem;
+    font-size: 2rem;
   }
 
   .hero-subtext {
-    font-size: 1.125rem;
+    font-size: 1rem;
+    margin-bottom: 28px;
   }
 
   .section-title {
-    font-size: 2rem;
+    font-size: 1.75rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+    margin-bottom: 40px;
   }
 
   .cta-title {
-    font-size: 2rem;
+    font-size: 1.75rem;
+  }
+
+  .cta-subtitle {
+    font-size: 1rem;
   }
 
   .floating-card {
@@ -772,16 +810,94 @@ section {
     padding: 60px 0;
   }
 
+  .container {
+    padding: 0 16px;
+  }
+
   .impact-grid,
   .programs-grid,
   .reasons-grid {
     grid-template-columns: 1fr;
   }
+
+  .ecosystem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .founder-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .founder-photo {
+    width: 160px;
+    height: 160px;
+  }
+
+  .founder-name {
+    font-size: 1.5rem;
+  }
+
+  .founder-bio {
+    font-size: 0.95rem;
+  }
+
+  .founder-contact-section {
+    padding: 20px;
+  }
+
+  .contact-links {
+    gap: 8px;
+  }
+
+  .contact-link {
+    padding: 12px 14px;
+    min-width: 80px;
+    font-size: 0.8rem;
+  }
+
+  .cta-section {
+    padding: 80px 20px;
+  }
+
+  .cta-button {
+    padding: 18px 36px;
+    font-size: 1rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-highlights {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
 }
 
 @media (max-width: 480px) {
+  .hero-section {
+    padding: 40px 16px;
+  }
+
   .hero-headline {
-    font-size: 1.875rem;
+    font-size: 1.65rem;
+    line-height: 1.25;
+  }
+
+  .hero-subtext {
+    font-size: 0.95rem;
   }
 
   .hero-cta {
@@ -791,6 +907,48 @@ section {
 
   .hero-cta button {
     width: 100%;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 32px;
+  }
+
+  section {
+    padding: 48px 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card .stat-number {
+    font-size: 2.25rem;
+  }
+
+  .founder-photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .cta-title {
+    font-size: 1.5rem;
+  }
+
+  .cta-section {
+    padding: 60px 16px;
+  }
+
+  .partner-card {
+    padding: 24px;
+  }
+
+  .story-content {
+    padding: 24px;
   }
 }
 

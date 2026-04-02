@@ -294,26 +294,14 @@
   margin: 0 auto;
 }
 
-.founder-image-large {
-  display: flex;
-  justify-content: center;
-}
-
-.founder-image-placeholder-large {
+.founder-photo-large {
   width: 250px;
   height: 250px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #ff6b6b 0%, #667eea 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
-}
-
-.founder-initials-large {
-  font-size: 4rem;
-  font-weight: 800;
-  color: white;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 4px solid #e2e8f0;
 }
 
 .founder-name-large {
@@ -820,17 +808,22 @@
 @media (max-width: 968px) {
   .founder-detail-content {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 32px;
     text-align: center;
   }
 
-  .founder-image-placeholder-large {
-    width: 200px;
-    height: 200px;
+  .founder-image-large {
+    display: flex;
+    justify-content: center;
   }
 
-  .founder-initials-large {
-    font-size: 3rem;
+  .founder-photo-large {
+    width: 180px;
+    height: 180px;
+  }
+
+  .founder-achievements-large {
+    align-items: center;
   }
 
   .contact-grid {
@@ -838,6 +831,10 @@
   }
 
   .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resources-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -879,20 +876,58 @@
   }
 
   .page-title {
-    font-size: 1.875rem;
+    font-size: 1.65rem;
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
   }
 
   .contact-form-card,
   .contact-info-card,
   .social-card {
-    padding: 24px;
+    padding: 20px;
   }
 
   .cta-box {
-    padding: 40px 24px;
+    padding: 32px 20px;
   }
 
   .cta-box-title {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
+  }
+
+  .cta-box-text {
+    font-size: 1rem;
+  }
+
+  .founder-photo-large {
+    width: 150px;
+    height: 150px;
+  }
+
+  .founder-name-large {
+    font-size: 1.5rem;
+  }
+
+  .founder-bio-large {
+    font-size: 1rem;
+  }
+
+  .mission-card,
+  .vision-card {
+    padding: 24px;
+  }
+
+  .mv-title {
+    font-size: 1.375rem;
+  }
+
+  .partnership-card {
+    padding: 24px;
+  }
+
+  .resources-grid {
+    grid-template-columns: 1fr;
   }
 }

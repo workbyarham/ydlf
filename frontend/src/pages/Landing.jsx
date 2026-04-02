@@ -198,9 +198,7 @@ const Landing = () => {
           <p className="section-subtitle">{founderData.subtitle}</p>
           <div className="founder-content">
             <div className="founder-image-wrapper">
-              <div className="founder-image-placeholder">
-                <span className="founder-initials">ASB</span>
-              </div>
+              <img src="/founder.png" alt="Founder" className="founder-photo" />
             </div>
             <div className="founder-details">
               <h3 className="founder-name">{founderData.founder.name}</h3>
