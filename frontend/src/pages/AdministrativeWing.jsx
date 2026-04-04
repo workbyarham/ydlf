@@ -95,10 +95,10 @@ const AdministrativeWing = () => {
                     <Link to="/contact" className="package-btn-primary">
                       Get Started
                     </Link>
-                    <button className="package-btn-secondary">
+                    <a href="https://drive.google.com/file/d/1csN4CtwqyGLgC5_rPaq2SUf8f3GqrzPe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="package-btn-secondary">
                       <Download className="h-4 w-4" />
                       Download Brochure
-                    </button>
+                    </a>
                   </div>
                 </Card>
               ))}
@@ -141,10 +141,10 @@ const AdministrativeWing = () => {
                   <Link to="/contact" className="premium-btn-primary">
                     Let's Talk Partnership
                   </Link>
-                  <button className="premium-btn-secondary">
+                  <a href="https://drive.google.com/file/d/1csN4CtwqyGLgC5_rPaq2SUf8f3GqrzPe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="premium-btn-secondary">
                     <Download className="h-5 w-5" />
                     Download Complete Package Details
-                  </button>
+                  </a>
                 </div>
               </Card>
             </div>

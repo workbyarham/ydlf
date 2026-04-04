@@ -97,7 +97,7 @@ const Programs = () => {
               <p className="cta-box-text">
                 Contact us to request specific learning materials or suggest new resources
               </p>
-              <a href="/contact" className="cta-box-button">
+              <a href="https://linktr.ee/ydlf" target="_blank" rel="noopener noreferrer" className="cta-box-button">
                 Get in Touch
               </a>
             </div>

@@ -128,10 +128,10 @@ const TakeAction = () => {
                         <Award className="h-5 w-5" />
                         Schedule Partnership Discussion
                       </Link>
-                      <button className="platinum-cta-secondary-new">
+                      <a href="https://drive.google.com/file/d/1csN4CtwqyGLgC5_rPaq2SUf8f3GqrzPe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="platinum-cta-secondary-new">
                         <Download className="h-5 w-5" />
                         Download Complete Proposal
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </Card>
